@@ -29,7 +29,7 @@ Built with **React 19**, **Vite**, **Axios**, and a **JSON Server** mock API, wi
 
 | | |
 | :--- | :--- |
-| **Deployed app** | **[Open live site](https://YOUR-LIVE-DEMO-URL.example)** ← replace with your Vercel, Netlify, or GitHub Pages URL after deployment |
+| No Live |  Using Fake Database cant be live this project |
 
 > **Note:** The app calls `http://localhost:3000` for the API. For a public live demo, deploy the frontend and either host **JSON Server** (or a compatible API) and set your API base URL via environment variables, or document that the demo is **view-only** / **local API required**.
 
